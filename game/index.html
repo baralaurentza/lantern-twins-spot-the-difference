@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Twins — Spot the Difference</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="hud">
+  <div class="brand"><span class="lantern-dot"></span> Lantern Twins</div>
+  <div id="scene-name">Night Market</div>
+  <div id="counter" aria-live="polite">Found 0 / 7 · 7 to go</div>
+  <div id="score">Score 0</div>
+  <div id="hearts" aria-label="hearts">♥♥♥</div>
+  <div class="hud-btns">
+    <button id="hint-btn" title="Hint (H)">💡 Hint <span id="hint-count">3</span></button>
+    <button id="pause-btn" title="Pause (P)">⏸</button>
+    <button id="mute-btn" title="Mute (M)">🔊</button>
+    <button id="menu-btn" title="Menu (Esc)">☰ Menu</button>
+  </div>
+</header>
+<div id="timer-wrap"><div id="timer-bar"></div><span id="timer-text">2:30</span></div>
+<main id="stage">
+  <figure class="panel"><canvas id="left" width="640" height="480"></canvas><figcaption>Original</figcaption></figure>
+  <figure class="panel"><canvas id="right" width="640" height="480"></canvas><figcaption>Twin</figcaption></figure>
+  <div id="toast" aria-live="polite"></div>
+  <section id="overlay"></section>
+</main>
+<footer>Click either picture where they differ · H hint · P pause · R restart · M mute · Esc menu</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
